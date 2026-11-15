@@ -18,6 +18,30 @@ I'll check and get back to you as soon as I can. Thanks!
 
 ## Changelog
 
+### 2026-11-15
+
+- **JSON Agent upgrade** — multi-step processing with inspectable execution steps, queued requests, pause and regenerate controls, plus token usage and estimated cost
+- **JSON attachments** — paste or edit JSON as an attachment; open pending and sent attachments in a syntax-highlighted viewer
+- **Custom models** — subscribers can save and switch between model providers, API URLs, models, and API keys; configurations are stored in the browser
+- **Plus / Pro plans** — added plans with built-in Agent allowances, remaining monthly quota, plan-change previews, and in-app cancellation of renewal
+- **Editor isolation** — Agent edits stay in the current pane and remain undoable; switching from one pane to two no longer triggers an overwrite of the other pane
+- **Table performance** — automatic column widths use the current page, with fewer repeated measurements and unnecessary cell renders
+
+### 2026-11-08
+
+- **JSON Agent** — use natural language to query, analyze, and transform JSON, process attachments, and export JSON, CSV, or Excel; removed the previous AI repair button
+- **Editable diff** — edit either side and drop files into the target pane; switching comparison mode preserves undo history, selections, and the active pane's scroll position, with automatic data binding paused during comparison
+- **Toolbar layout** — consolidated settings in a fixed-height bottom toolbar with horizontal scrolling on narrow screens
+- **Draft saving** — improved saving of both panes and handling of rapid switches between history entries
+- **Share navigation** — opening another share link in the same tab now loads its JSON without a page refresh and ignores outdated loading results
+- **Copy and export feedback** — copy success appears only after the clipboard write succeeds; Excel export offers download without an unsupported copy action
+
+### 2026-11-01
+
+- **Ad-free subscriptions** — added monthly and yearly subscriptions with embedded checkout and Google / GitHub account binding to restore access
+- **More editing space** — removed the large page header and kept the locked editor layout stable when advertisement spacing changes
+- **Support the project** — added a Buy Me a Coffee link
+
 ### 2026-10-31
 
 - **Open JSON from a link** — load and format URL-encoded JSON via `#json=`; existing compressed share links remain supported
@@ -117,7 +141,7 @@ I'll check and get back to you as soon as I can. Thanks!
 - **Keyboard shortcuts panel** — view and customize shortcuts, with browser default keys handled cleanly
 - Fixed a scroll glitch when unfolding
 
-<!-- changelog-synced: 2a5ad3863077111cdb6f84deadb0c5a5140daa37 -->
+<!-- changelog-synced: 9496f621417fb8feaaa2d73b5a88fcc892d4454a -->
 
 ## Star History
 
