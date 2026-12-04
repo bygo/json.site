@@ -18,6 +18,13 @@ I'll check and get back to you as soon as I can. Thanks!
 
 ## Changelog
 
+### 2026-12-05
+
+- **JSON comparison** — match fields by key and highlight changes within strings and numbers. Invalid JSON falls back to a text diff.
+- **Agent** — the sidebar opens at 30% width and expands to 50%. Paste JSON objects or arrays as attachments, or use smart repair on inputs up to 50 KiB.
+- **Plans and payments** — new annual plans cost US$19 for Plus and US$59 for Pro. WeChat Pay is available in the Chinese interface.
+- **Footer** — check remaining Agent quota in the toolbar. The coffee icon is now beside GitHub, leaving only “Remove ads” under the ad.
+
 ### 2026-11-15
 
 - **JSON Agent upgrade** — multi-step processing with inspectable execution steps, queued requests, pause and regenerate controls, plus token usage and estimated cost
@@ -141,7 +148,7 @@ I'll check and get back to you as soon as I can. Thanks!
 - **Keyboard shortcuts panel** — view and customize shortcuts, with browser default keys handled cleanly
 - Fixed a scroll glitch when unfolding
 
-<!-- changelog-synced: 9496f621417fb8feaaa2d73b5a88fcc892d4454a -->
+<!-- changelog-synced: 76fa918137fb3512d6dbbc4ce9364bbd665a683e -->
 
 ## Star History
 
